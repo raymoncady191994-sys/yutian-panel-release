@@ -3,5 +3,6 @@ changeLogLink: ""
 publishTime: '2026-12-18 12:50:00'
 package: https://aka.doubaocdn.com/s/AuzcY6orb2
 changeLog: |
-  1. 面板内实测更新流程：关于页「检查更新」→「一键更新」→ 自动重启。
-  2. 本版本仅用于验证，功能与上一版一致。
+  1. 关于页新增「检查更新 / 一键更新」，可在面板内直接完成升级并自动重启。
+  2. 更新清单托管在 GitHub，更新包走 CDN 下载。
+  3. 升级前自动备份 static/dist、static/build 与 version.yaml，启动失败自动回滚。
