@@ -1,7 +1,7 @@
-version: 1.0.1
+version: 1.0.2
 changeLogLink: ""
-publishTime: '2026-12-18 12:25:00'
-package: https://aka.doubaocdn.com/s/bIvTdEJ5pB
+publishTime: '2026-12-18 12:33:00'
+package: https://aka.doubaocdn.com/s/EUVrrw8224
 changeLog: |
-  1. 测试更新通道：验证检查更新、CDN 下载、覆盖安装、自动重启整条链路。
-  2. 本版本仅用于验证升级流程，功能与 1.0.0 一致。
+  1. 测试更新通道（配置源 GitHub + 下载包 CDN）是否可用。
+  2. 本版本仅用于验证链路，功能与 1.0.1 一致。
