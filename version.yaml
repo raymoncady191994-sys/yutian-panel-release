@@ -1,8 +1,7 @@
-version: 1.0.0
+version: 1.0.1
 changeLogLink: ""
-publishTime: '2026-12-18 12:09:27'
+publishTime: '2026-12-18 12:25:00'
+package: https://aka.doubaocdn.com/s/bIvTdEJ5pB
 changeLog: |
-  1. 雨天面板 1.0.0 首个正式版，品牌与界面全面替换为雨天。
-  2. 关于页只保留版本号与更新时间，新增「检查更新」，移除更新日志 / Github / Telegram / 提交BUG 入口。
-  3. 更新清单迁移到线上配置（GitHub 托管），检查更新读取远端版本号与更新说明。
-  4. 修复源码包 CRLF、系统 cron 环境变量与 task 命令缺失导致的定时任务不执行问题。
+  1. 测试更新通道：验证检查更新、CDN 下载、覆盖安装、自动重启整条链路。
+  2. 本版本仅用于验证升级流程，功能与 1.0.0 一致。
