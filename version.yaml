@@ -1,7 +1,7 @@
 version: 1.0.3
 changeLogLink: ""
-publishTime: '2026-12-18 12:40:00'
-package: https://aka.doubaocdn.com/s/6iRqseySIO
+publishTime: '2026-12-18 12:45:00'
+package: https://aka.doubaocdn.com/s/rL7ZQqpLsM
 changeLog: |
   1. 面板内实测更新流程：关于页「检查更新」→「一键更新」→ 自动重启。
   2. 本版本仅用于验证，功能与上一版一致。
